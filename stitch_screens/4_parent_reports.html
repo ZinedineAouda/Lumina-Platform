@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Parent App Reports Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#735578",
+                        "on-surface-variant": "#5a6062",
+                        "primary-container": "#b7eedd",
+                        "surface-container-highest": "#dee3e6",
+                        "primary-fixed": "#b7eedd",
+                        "tertiary-dim": "#66496b",
+                        "on-primary": "#e3fff5",
+                        "secondary-dim": "#30595f",
+                        "secondary": "#3c656c",
+                        "surface-variant": "#dee3e6",
+                        "inverse-surface": "#0c0f10",
+                        "on-tertiary": "#fff7fb",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-container": "#265a4e",
+                        "error-dim": "#67040d",
+                        "tertiary-fixed": "#fad3fd",
+                        "on-background": "#2d3335",
+                        "on-secondary-container": "#2e585e",
+                        "on-tertiary-fixed": "#4f3455",
+                        "primary-fixed-dim": "#a9dfcf",
+                        "on-error-container": "#6e0a12",
+                        "secondary-fixed-dim": "#b1dce3",
+                        "surface-container-high": "#e5e9eb",
+                        "on-error": "#fff7f6",
+                        "on-secondary": "#ebfcff",
+                        "inverse-on-surface": "#9b9d9e",
+                        "primary-dim": "#275c50",
+                        "outline": "#767c7e",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#386268",
+                        "background": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#6d4f72",
+                        "error-container": "#fa746f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d5dbdd",
+                        "surface-container-low": "#f1f4f5",
+                        "secondary-container": "#bfeaf1",
+                        "on-surface": "#2d3335",
+                        "surface-container": "#ebeef0",
+                        "on-tertiary-container": "#634668",
+                        "on-primary-fixed": "#0f483c",
+                        "tertiary-fixed-dim": "#ebc5ef",
+                        "error": "#a83836",
+                        "on-primary-fixed-variant": "#316458",
+                        "secondary-fixed": "#bfeaf1",
+                        "tertiary-container": "#fad3fd",
+                        "on-secondary-fixed": "#1a454b",
+                        "outline-variant": "#adb3b5",
+                        "inverse-primary": "#baf1e0",
+                        "surface-tint": "#34685b",
+                        "primary": "#34685b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Lexend"],
+                        "label": ["Lexend"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; background-color: #f8f9fa; color: #2d3335; margin: 0; padding-bottom: 100px; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-outlined[data-weight="fill"] { font-variation-settings: 'FILL' 1; }
+        
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center bg-[#f9fafb] dark:bg-[#1a1c1e] rounded-b-[2rem] shadow-none bg-[#f1f4f5] dark:bg-[#2d3335] tonal shift transition-transform duration-300 ease-out">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#56CCF2] dark:text-[#56CCF2] text-2xl" data-icon="bubble_chart">bubble_chart</span>
+<span class="font-['Plus_Jakarta_Sans'] font-extrabold text-2xl text-[#56CCF2] dark:text-[#56CCF2]">CalmConnect</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling woman with warm soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG3ZOc9N5Ct3kPk8W18Ebz6CJwNxI4mwdnDXDSjKgJseca1IzYS2cnBi_kkbH0kybGbxeSOLyE123Kt-i4B5VUHNhzBw5TKW0csfdvjmuvtv9Ei46MGMlaIYSRVLzuM_Y4jvz8dBGLxfQZC3B78OIFg9Cx5kZOeDL5Gq0pOeH-6yto0mbs6q41WrQ4-gAgeG55PdSCzFaBGhUDk7b3u8E8P7gTfL-XO3jxOACgyOrBGsyzRtwv8NE3B4aKwnvctJEqqWWhTSwsUWQ"/>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-28 px-4 md:px-8 max-w-5xl mx-auto space-y-8">
+<!-- Header Section -->
+<div class="flex flex-col gap-2">
+<h1 class="font-headline font-bold text-3xl text-on-surface tracking-tight">Weekly Insights</h1>
+<p class="font-body text-base text-on-surface-variant">Reviewing Alex's emotional trends for Sept 18 - 24.</p>
+</div>
+<!-- Weekly Mood Chart (Abstracted via UI) -->
+<section class="bg-surface-container-low rounded-xl p-6 relative overflow-hidden">
+<div class="flex justify-between items-center mb-6 relative z-10">
+<h2 class="font-headline font-semibold text-xl text-on-surface">Emotion Trends</h2>
+<button class="flex items-center gap-2 bg-surface-container-lowest text-secondary px-4 py-2 rounded-full font-label font-medium text-sm hover:bg-surface-container-high transition-colors">
+<span>This Week</span>
+<span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+<!-- Faux Bar Chart Representation -->
+<div class="h-48 flex items-end justify-between gap-2 relative z-10 mt-4">
+<!-- Mon -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-secondary-container rounded-t-DEFAULT h-3/4 opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Mon</span>
+</div>
+<!-- Tue -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-secondary-container rounded-t-DEFAULT h-1/2 opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Tue</span>
+</div>
+<!-- Wed -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-error-container rounded-t-DEFAULT h-full opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Wed</span>
+</div>
+<!-- Thu -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-[#56CCF2]/30 rounded-t-DEFAULT h-2/3 opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Thu</span>
+</div>
+<!-- Fri -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-[#56CCF2]/30 rounded-t-DEFAULT h-1/3 opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Fri</span>
+</div>
+<!-- Sat -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-tertiary-container rounded-t-DEFAULT h-1/2 opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Sat</span>
+</div>
+<!-- Sun -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-secondary-container rounded-t-DEFAULT h-2/4 opacity-80 hover:opacity-100 transition-opacity"></div>
+<span class="font-label text-xs text-on-surface-variant">Sun</span>
+</div>
+</div>
+<!-- Decorative Background Element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-[#56CCF2]/20 to-transparent rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
+</section>
+<!-- Smart Insights Card -->
+<section class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_8px_24px_rgba(45,51,53,0.05)] border border-outline-variant/15 flex flex-col md:flex-row gap-6 items-start relative overflow-hidden">
+<div class="p-4 bg-tertiary-container rounded-full text-on-tertiary-container flex-shrink-0 z-10">
+<span class="material-symbols-outlined text-3xl" data-icon="lightbulb" data-weight="fill">lightbulb</span>
+</div>
+<div class="flex flex-col gap-3 z-10">
+<h3 class="font-headline font-bold text-xl text-on-surface">Smart Insights</h3>
+<p class="font-body text-base text-on-surface leading-relaxed">
+                    Alex shows frustration frequently around <span class="font-semibold text-error">5:00 PM</span>.
+                </p>
+<div class="mt-2 bg-surface-container-low p-4 rounded-lg inline-block">
+<p class="font-body text-sm text-[#56CCF2] font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[#56CCF2] text-sm">auto_awesome</span>
+                        Suggestion: Start quiet time 15 mins earlier.
+                    </p>
+</div>
+</div>
+<!-- Subtle glow effect -->
+<div class="absolute bottom-0 left-10 w-40 h-40 bg-tertiary-container/30 rounded-full blur-2xl translate-y-1/2"></div>
+</section>
+<!-- Behavioral Logs List -->
+<section class="space-y-4">
+<h2 class="font-headline font-semibold text-xl text-on-surface pl-2">Recent Behavioral Logs</h2>
+<div class="flex flex-col gap-4">
+<!-- Log Item 1 -->
+<div class="bg-surface-container-low rounded-[2rem] p-5 flex items-center justify-between hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center text-on-error-container">
+<span class="material-symbols-outlined">sentiment_dissatisfied</span>
+</div>
+<div>
+<h4 class="font-headline font-semibold text-on-surface">High Frustration</h4>
+<p class="font-label text-sm text-on-surface-variant">Wednesday, 5:15 PM • Homework Time</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<!-- Log Item 2 -->
+<div class="bg-surface-container-low rounded-[2rem] p-5 flex items-center justify-between hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-[#56CCF2]/20 flex items-center justify-center text-[#56CCF2]">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</div>
+<div>
+<h4 class="font-headline font-semibold text-on-surface">Calm &amp; Regulated</h4>
+<p class="font-label text-sm text-on-surface-variant">Thursday, 10:00 AM • Morning Walk</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+<!-- Log Item 3 -->
+<div class="bg-surface-container-low rounded-[2rem] p-5 flex items-center justify-between hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container">
+<span class="material-symbols-outlined">energy_savings_leaf</span>
+</div>
+<div>
+<h4 class="font-headline font-semibold text-on-surface">Sensory Seeking</h4>
+<p class="font-label text-sm text-on-surface-variant">Saturday, 2:30 PM • Playground</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<button class="w-full py-4 text-[#56CCF2] font-label font-medium hover:underline text-sm mt-2">View Full Log History</button>
+</section>
+<!-- Export Button -->
+<section class="pt-6 pb-8">
+<button class="w-full bg-[#27AE60] text-white font-headline font-bold text-lg py-5 rounded-full shadow-[0_8px_24px_rgba(45,51,53,0.05)] hover:opacity-90 transition-opacity flex items-center justify-center gap-3 relative overflow-hidden group">
+<div class="absolute inset-x-0 top-0 h-px bg-white/20"></div>
+<span class="material-symbols-outlined" data-icon="download">download</span>
+<span>Export Report to PDF</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-[#1a1c1e]/80 backdrop-blur-xl rounded-t-[3rem] border-none shadow-[0_-8px_24px_rgba(0,0,0,0.04)] bg-[#f1f4f5] dark:bg-[#2d3335] tonal shift">
+<!-- Inactive: Home -->
+<a class="flex flex-col items-center justify-center text-[#3c656c] dark:text-[#8e9192] px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] rounded-full active:scale-90 transition-all duration-300 spring-behavior" href="{{DATA:SCREEN:SCREEN_9}}">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="home">home</span>
+<span class="font-['Lexend'] font-medium text-xs">Home</span>
+</a>
+<!-- Active: Insights -->
+<a class="flex flex-col items-center justify-center bg-[#56CCF2]/10 dark:bg-[#56CCF2]/10 text-[#56CCF2] dark:text-[#56CCF2] rounded-full px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] active:scale-90 transition-all duration-300 spring-behavior" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="insights" data-weight="fill">insights</span>
+<span class="font-['Lexend'] font-medium text-xs">Insights</span>
+</a>
+<!-- Inactive: Library -->
+<a class="flex flex-col items-center justify-center text-[#3c656c] dark:text-[#8e9192] px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] rounded-full active:scale-90 transition-all duration-300 spring-behavior" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="category">category</span>
+<span class="font-['Lexend'] font-medium text-xs">Library</span>
+</a>
+<!-- Inactive: Account -->
+<a class="flex flex-col items-center justify-center text-[#3c656c] dark:text-[#8e9192] px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] rounded-full active:scale-90 transition-all duration-300 spring-behavior" href="{{DATA:SCREEN:SCREEN_7}}">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="person">person</span>
+<span class="font-['Lexend'] font-medium text-xs">Account</span>
+</a>
+</nav>
+</body></html>

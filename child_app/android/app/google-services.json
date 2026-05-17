@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "8460466380",
+    "project_id": "autism-app-4ded5",
+    "storage_bucket": "autism-app-4ded5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8460466380:android:08c822046544a730652a69",
+        "android_client_info": {
+          "package_name": "com.autism.parent_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9dOiTuK16H-HInPmNpTOiNFmImfBofRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8460466380:android:eeea691e76d77d7d652a69",
+        "android_client_info": {
+          "package_name": "com.autismassist.child_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9dOiTuK16H-HInPmNpTOiNFmImfBofRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8460466380:android:3bf72901f0182811652a69",
+        "android_client_info": {
+          "package_name": "com.autismassist.parent_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9dOiTuK16H-HInPmNpTOiNFmImfBofRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

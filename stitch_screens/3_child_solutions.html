@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>What would help? - CalmConnect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#735578",
+                      "on-surface-variant": "#5a6062",
+                      "primary-container": "#b7eedd",
+                      "surface-container-highest": "#dee3e6",
+                      "primary-fixed": "#b7eedd",
+                      "tertiary-dim": "#66496b",
+                      "on-primary": "#e3fff5",
+                      "secondary-dim": "#30595f",
+                      "secondary": "#3c656c",
+                      "surface-variant": "#dee3e6",
+                      "inverse-surface": "#0c0f10",
+                      "on-tertiary": "#fff7fb",
+                      "surface-bright": "#f8f9fa",
+                      "on-primary-container": "#265a4e",
+                      "error-dim": "#67040d",
+                      "tertiary-fixed": "#fad3fd",
+                      "on-background": "#2d3335",
+                      "on-secondary-container": "#2e585e",
+                      "on-tertiary-fixed": "#4f3455",
+                      "primary-fixed-dim": "#a9dfcf",
+                      "on-error-container": "#6e0a12",
+                      "secondary-fixed-dim": "#b1dce3",
+                      "surface-container-high": "#e5e9eb",
+                      "on-error": "#fff7f6",
+                      "on-secondary": "#ebfcff",
+                      "inverse-on-surface": "#9b9d9e",
+                      "primary-dim": "#275c50",
+                      "outline": "#767c7e",
+                      "surface": "#f8f9fa",
+                      "on-secondary-fixed-variant": "#386268",
+                      "background": "#f8f9fa",
+                      "on-tertiary-fixed-variant": "#6d4f72",
+                      "error-container": "#fa746f",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-dim": "#d5dbdd",
+                      "surface-container-low": "#f1f4f5",
+                      "secondary-container": "#bfeaf1",
+                      "on-surface": "#2d3335",
+                      "surface-container": "#ebeef0",
+                      "on-tertiary-container": "#634668",
+                      "on-primary-fixed": "#0f483c",
+                      "tertiary-fixed-dim": "#ebc5ef",
+                      "error": "#a83836",
+                      "on-primary-fixed-variant": "#316458",
+                      "secondary-fixed": "#bfeaf1",
+                      "tertiary-container": "#fad3fd",
+                      "on-secondary-fixed": "#1a454b",
+                      "outline-variant": "#adb3b5",
+                      "inverse-primary": "#baf1e0",
+                      "surface-tint": "#34685b",
+                      "primary": "#34685b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body": [
+                              "Lexend"
+                      ],
+                      "label": [
+                              "Lexend"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+      background-image: radial-gradient(#e5e9eb 2px, transparent 2px);
+      background-size: 30px 30px;
+    }
+    .done-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.95);
+      z-index: 100;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(8px);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-tertiary-container selection:text-on-tertiary-container min-h-screen flex flex-col">
+<!-- Done State Overlay -->
+<div class="done-overlay" id="doneOverlay">
+<div class="bg-white rounded-full p-12 shadow-xl mb-6">
+<span class="material-symbols-outlined text-[8rem] text-[#6FCF97]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="font-headline font-extrabold text-4xl text-[#34685b]">Great job!</h2>
+<p class="text-xl text-on-surface-variant mt-2">Returning home...</p>
+</div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center bg-white/80 backdrop-blur-md rounded-b-[2rem] shadow-sm">
+<button aria-label="Menu" class="w-12 h-12 flex items-center justify-center rounded-full text-[#34685b] dark:text-[#A3D9C9] hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] transition-colors scale-95 transition-transform duration-300 ease-out" onclick="window.location.href='{{DATA:SCREEN:SCREEN_19}}'">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-extrabold text-2xl text-[#34685b] dark:text-[#A3D9C9]">CalmConnect</h1>
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest border-2 border-surface-container-highest hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] transition-colors scale-95 transition-transform duration-300 ease-out cursor-pointer">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Portrait of a smiling young person with curly brown hair against a soft blue background, bright and welcoming lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_jVgtG6O_q6j0g21fk7jeTOUwuSXL8Njp4Ls3QhKMHc6d1m7Z78PhpvC0ovwYXWPIYow2fCbNBFCNK07sp9zfJL-7A5D2Bbc-UKK3tRIApVwOCYcwd4M83smTSmxqyj8UkjplDto_qSG-eXUYikBiwnBt7ZGYumUNc9sMV363jpmwDnr1T4Obs4nH0b0qCximRY44E63wC_VkiBSx1y-Cvsn93hVccyGcjFT9xD8BzdC1NZNbKlEtjkuL48FJo-7lVeuslppvphQ"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-28 pb-32 px-6 flex flex-col items-center justify-center max-w-4xl mx-auto w-full">
+<!-- Header Section -->
+<div class="text-center mb-12 w-full">
+<h2 class="font-headline font-extrabold text-3xl md:text-5xl leading-tight text-on-surface mb-2">What would help?</h2>
+<p class="font-body text-lg text-on-surface-variant max-w-lg mx-auto opacity-70">You're feeling angry. Let's find something better.</p>
+</div>
+<!-- Solutions Grid (Asymmetric & Oversized) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full px-4">
+<!-- Card 1: Go to Parent -->
+<button class="group relative bg-white border-4 border-[#EB5757] rounded-[3rem] p-6 flex flex-col items-center justify-center min-h-[300px] shadow-[0_10px_30px_rgba(235,87,87,0.4)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_15px_40px_rgba(235,87,87,0.6)] active:bg-[#EB5757] active:translate-y-0" onclick="handleSelection()">
+<div class="w-32 h-32 mb-6 rounded-full bg-[#EB5757]/20 flex items-center justify-center text-[#EB5757] border-4 border-white shadow-inner group-active:bg-white group-active:text-[#EB5757]">
+<span class="material-symbols-outlined text-[5rem]" style="font-variation-settings: 'FILL' 1;">family_restroom</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface text-center px-4 py-2 bg-surface-container-low rounded-full group-active:bg-white/20 group-active:text-white">Go to Parent</h3>
+</button>
+<!-- Card 2: Quiet Room -->
+<button class="group relative bg-white border-4 border-[#2F80ED] rounded-[3rem] p-6 flex flex-col items-center justify-center min-h-[300px] shadow-[0_10px_30px_rgba(47,128,237,0.4)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_15px_40px_rgba(47,128,237,0.6)] active:bg-[#2F80ED] active:translate-y-0 md:mt-12" onclick="handleSelection()">
+<div class="w-32 h-32 mb-6 rounded-full bg-[#2F80ED]/20 flex items-center justify-center text-[#2F80ED] border-4 border-white shadow-inner group-active:bg-white group-active:text-[#2F80ED]">
+<span class="material-symbols-outlined text-[5rem]" style="font-variation-settings: 'FILL' 1;">headphones</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface text-center px-4 py-2 bg-surface-container-low rounded-full group-active:bg-white/20 group-active:text-white">Quiet Room</h3>
+</button>
+<!-- Card 3: Sensory Toy -->
+<button class="group relative bg-white border-4 border-[#6FCF97] rounded-[3rem] p-6 flex flex-col items-center justify-center min-h-[300px] shadow-[0_10px_30px_rgba(111,207,151,0.4)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_15px_40px_rgba(111,207,151,0.6)] active:bg-[#6FCF97] active:translate-y-0" onclick="handleSelection()">
+<div class="w-32 h-32 mb-6 rounded-full bg-[#6FCF97]/20 flex items-center justify-center text-[#219653] border-4 border-white shadow-inner group-active:bg-white group-active:text-[#219653]">
+<span class="material-symbols-outlined text-[5rem]" style="font-variation-settings: 'FILL' 1;">toys</span>
+</div>
+<h3 class="font-headline font-bold text-xl text-on-surface text-center px-4 py-2 bg-surface-container-low rounded-full group-active:bg-white/20 group-active:text-white">Sensory Toy</h3>
+</button>
+</div>
+</main>
+<script>
+  function handleSelection() {
+    const overlay = document.getElementById('doneOverlay');
+    overlay.style.display = 'flex';
+    setTimeout(() => {
+      window.location.href = '{{DATA:SCREEN:SCREEN_16}}';
+    }, 1500);
+  }
+</script>
+</body></html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CalmConnect - Feelings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#735578",
+                        "on-surface-variant": "#5a6062",
+                        "primary-container": "#b7eedd",
+                        "surface-container-highest": "#dee3e6",
+                        "primary-fixed": "#b7eedd",
+                        "tertiary-dim": "#66496b",
+                        "on-primary": "#e3fff5",
+                        "secondary-dim": "#30595f",
+                        "secondary": "#3c656c",
+                        "surface-variant": "#dee3e6",
+                        "inverse-surface": "#0c0f10",
+                        "on-tertiary": "#fff7fb",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-container": "#265a4e",
+                        "error-dim": "#67040d",
+                        "tertiary-fixed": "#fad3fd",
+                        "on-background": "#2d3335",
+                        "on-secondary-container": "#2e585e",
+                        "on-tertiary-fixed": "#4f3455",
+                        "primary-fixed-dim": "#a9dfcf",
+                        "on-error-container": "#6e0a12",
+                        "secondary-fixed-dim": "#b1dce3",
+                        "surface-container-high": "#e5e9eb",
+                        "on-error": "#fff7f6",
+                        "on-secondary": "#ebfcff",
+                        "inverse-on-surface": "#9b9d9e",
+                        "primary-dim": "#275c50",
+                        "outline": "#767c7e",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#386268",
+                        "background": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#6d4f72",
+                        "error-container": "#fa746f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d5dbdd",
+                        "surface-container-low": "#f1f4f5",
+                        "secondary-container": "#bfeaf1",
+                        "on-surface": "#2d3335",
+                        "surface-container": "#ebeef0",
+                        "on-tertiary-container": "#634668",
+                        "on-primary-fixed": "#0f483c",
+                        "tertiary-fixed-dim": "#ebc5ef",
+                        "error": "#a83836",
+                        "on-primary-fixed-variant": "#316458",
+                        "secondary-fixed": "#bfeaf1",
+                        "tertiary-container": "#fad3fd",
+                        "on-secondary-fixed": "#1a454b",
+                        "outline-variant": "#adb3b5",
+                        "inverse-primary": "#baf1e0",
+                        "surface-tint": "#34685b",
+                        "primary": "#34685b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": [
+                            "Plus Jakarta Sans", "sans-serif"
+                        ],
+                        "body": [
+                            "Lexend", "sans-serif"
+                        ],
+                        "label": [
+                            "Lexend", "sans-serif"
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+            background-color: theme('colors.surface-bright');
+            color: theme('colors.on-surface');
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface-bright min-h-screen antialiased text-on-surface pb-24 md:pb-0 pt-20">
+<!-- Top App Bar (Task-Focused: simple back button) -->
+<header class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center bg-[#f9fafb] tonal shift shadow-none rounded-b-[2rem]">
+<button aria-label="Go Back" class="text-[#34685b] hover:bg-[#f1f4f5] transition-colors p-2 rounded-full scale-95 transition-transform duration-300 ease-out active:scale-90" onclick="window.location.href='{{DATA:SCREEN:SCREEN_16}}'">
+<span class="material-symbols-outlined text-3xl">arrow_back</span>
+</button>
+<h1 class="font-headline font-extrabold text-2xl text-[#34685b]">Feelings</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="max-w-3xl mx-auto px-6 mt-8">
+<div class="text-center mb-10">
+<h2 class="font-headline font-bold text-[2.5rem] tracking-tight leading-tight text-on-surface mb-2">How are you feeling?</h2>
+<p class="font-body text-lg text-on-surface-variant">Tap the picture that matches your mood.</p>
+</div>
+<div class="grid grid-cols-2 gap-6 md:gap-8">
+<!-- Happy -->
+<button class="bg-[#E9F8F0] rounded-xl p-8 flex flex-col items-center justify-center gap-4 hover:brightness-95 active:bg-[#D4F0E0] active:scale-95 transition-all duration-300 ease-out shadow-[0_8px_24px_rgba(0,0,0,0.05)] border-none group" onclick="window.location.href='{{DATA:SCREEN:SCREEN_12}}'">
+<span class="material-symbols-outlined text-[5rem] text-[#6FCF97] group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">sentiment_satisfied</span>
+<span class="font-headline font-bold text-2xl text-[#6FCF97]">Happy</span>
+</button>
+<!-- Sad -->
+<button class="bg-[#EAF6FF] rounded-xl p-8 flex flex-col items-center justify-center gap-4 hover:brightness-95 active:bg-[#D4EAFF] active:scale-95 transition-all duration-300 ease-out shadow-[0_8px_24px_rgba(0,0,0,0.05)] border-none group" onclick="window.location.href='{{DATA:SCREEN:SCREEN_12}}'">
+<span class="material-symbols-outlined text-[5rem] text-[#56CCF2] group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">sentiment_dissatisfied</span>
+<span class="font-headline font-bold text-2xl text-[#56CCF2]">Sad</span>
+</button>
+<!-- Angry -->
+<button class="bg-[#FFEAEA] rounded-xl p-8 flex flex-col items-center justify-center gap-4 hover:brightness-95 active:bg-[#FFD4D4] active:scale-95 transition-all duration-300 ease-out shadow-[0_8px_24px_rgba(0,0,0,0.05)] border-none group" onclick="window.location.href='{{DATA:SCREEN:SCREEN_12}}'">
+<span class="material-symbols-outlined text-[5rem] text-[#EB5757] group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">mood_bad</span>
+<span class="font-headline font-bold text-2xl text-[#EB5757]">Angry</span>
+</button>
+<!-- Scared -->
+<button class="bg-[#F6ECFF] rounded-xl p-8 flex flex-col items-center justify-center gap-4 hover:brightness-95 active:bg-[#ECD4FF] active:scale-95 transition-all duration-300 ease-out shadow-[0_8px_24px_rgba(0,0,0,0.05)] border-none group" onclick="window.location.href='{{DATA:SCREEN:SCREEN_12}}'">
+<span class="material-symbols-outlined text-[5rem] text-[#BB6BD9] group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">sentiment_very_dissatisfied</span>
+<span class="font-headline font-bold text-2xl text-[#BB6BD9]">Scared</span>
+</button>
+<!-- Tired -->
+<button class="bg-[#E6F0FF] rounded-xl p-8 flex flex-col items-center justify-center gap-4 hover:brightness-95 active:bg-[#D4E4FF] active:scale-95 transition-all duration-300 ease-out shadow-[0_8px_24px_rgba(0,0,0,0.05)] border-none group" onclick="window.location.href='{{DATA:SCREEN:SCREEN_12}}'">
+<span class="material-symbols-outlined text-[5rem] text-[#2F80ED] group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">bedtime</span>
+<span class="font-headline font-bold text-2xl text-[#2F80ED]">Tired</span>
+</button>
+<!-- Overstimulated -->
+<button class="bg-[#F2F2F2] rounded-xl p-8 flex flex-col items-center justify-center gap-4 hover:brightness-95 active:bg-[#E0E0E0] active:scale-95 transition-all duration-300 ease-out shadow-[0_8px_24px_rgba(0,0,0,0.05)] border-none group" onclick="window.location.href='{{DATA:SCREEN:SCREEN_12}}'">
+<span class="material-symbols-outlined text-[5rem] text-[#828282] group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">hearing_disabled</span>
+<span class="font-headline font-bold text-2xl text-[#828282] text-center leading-tight">Too Much</span>
+</button>
+</div>
+</main>
+</body></html>

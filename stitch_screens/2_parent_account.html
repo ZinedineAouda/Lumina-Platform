@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CalmConnect - Parent Account</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Lexend:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#a9dfcf",
+                    "surface-container-highest": "#dee3e6",
+                    "on-primary": "#e3fff5",
+                    "on-tertiary": "#fff7fb",
+                    "surface-dim": "#d5dbdd",
+                    "on-tertiary-container": "#634668",
+                    "outline": "#767c7e",
+                    "on-primary-container": "#265a4e",
+                    "primary-dim": "#275c50",
+                    "primary": "#34685b",
+                    "secondary-fixed": "#bfeaf1",
+                    "tertiary-dim": "#66496b",
+                    "surface-tint": "#34685b",
+                    "surface-container": "#ebeef0",
+                    "on-secondary-fixed": "#1a454b",
+                    "surface": "#f8f9fa",
+                    "surface-container-low": "#f1f4f5",
+                    "primary-fixed": "#b7eedd",
+                    "error-container": "#fa746f",
+                    "on-error-container": "#6e0a12",
+                    "inverse-surface": "#0c0f10",
+                    "on-error": "#fff7f6",
+                    "tertiary-container": "#fad3fd",
+                    "secondary-fixed-dim": "#b1dce3",
+                    "on-surface-variant": "#5a6062",
+                    "error": "#a83836",
+                    "secondary-container": "#bfeaf1",
+                    "on-primary-fixed": "#0f483c",
+                    "secondary": "#3c656c",
+                    "on-secondary": "#ebfcff",
+                    "tertiary-fixed": "#fad3fd",
+                    "on-surface": "#2d3335",
+                    "background": "#f8f9fa",
+                    "on-secondary-fixed-variant": "#386268",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#b7eedd",
+                    "secondary-dim": "#30595f",
+                    "surface-bright": "#f8f9fa",
+                    "surface-variant": "#dee3e6",
+                    "error-dim": "#67040d",
+                    "outline-variant": "#adb3b5",
+                    "on-background": "#2d3335",
+                    "on-tertiary-fixed-variant": "#6d4f72",
+                    "on-primary-fixed-variant": "#316458",
+                    "inverse-primary": "#baf1e0",
+                    "surface-container-high": "#e5e9eb",
+                    "tertiary-fixed-dim": "#ebc5ef",
+                    "on-tertiary-fixed": "#4f3455",
+                    "tertiary": "#735578",
+                    "on-secondary-container": "#2e585e",
+                    "inverse-on-surface": "#9b9d9e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Lexend"],
+                    "label": ["Lexend"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #2d3335;
+            font-family: 'Lexend', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center bg-[#f9fafb] dark:bg-[#1a1c1e] rounded-b-[2rem]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#34685b] dark:text-[#A3D9C9] text-3xl" data-icon="bubble_chart">bubble_chart</span>
+<h1 class="font-['Plus_Jakarta_Sans'] font-extrabold text-2xl text-[#34685b] dark:text-[#A3D9C9]">CalmConnect</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#3c656c] p-2 hover:bg-[#f1f4f5] rounded-full transition-colors" data-icon="notifications">notifications</button>
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border-2 border-surface-container">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling woman with a warm, friendly expression in soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkv8BV2oBx4nl4M-421hI1gwYANZ9P-J4X-Lh2wXxtkdt_0_vSy-bSP6Jp3MkerMmrtoRkW00q48zZEqjphnQSRyVXuMIUdFEhhn0FbmEpX6M6Ijr0mxTy_eO-j0YA67_8wG9heke1RBA8Kf5pokJ6gnvDP9ItayFGBw8KsSmw4g0cIRrgvS3uZSAHSmJElr1202rdPRLrO6Abt2L2tA1Mg6NhpyPBpfjHnE4VGG4T0MpZ-JMwskqfhlArAwl2CVT6f3h-3E-e9Dk"/>
+</div>
+</div>
+</header>
+<main class="pt-28 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Sensory Anchor / Hero -->
+<section class="mb-12">
+<div class="bg-tertiary-container/30 rounded-xl p-8 flex flex-col md:flex-row items-center gap-8 relative overflow-hidden">
+<div class="z-10 flex-1">
+<span class="text-tertiary font-bold tracking-widest text-xs uppercase mb-2 block">Parent Dashboard</span>
+<h2 class="font-headline text-4xl font-bold text-on-background leading-tight mb-4">Manage your <br/><span class="text-tertiary">Family Sanctuary</span></h2>
+<p class="text-on-surface-variant max-w-sm font-body">Everything you need to keep your home environment calm, connected, and focused.</p>
+</div>
+<div class="relative w-full md:w-64 h-48 rounded-lg overflow-hidden bg-white shadow-sm z-10">
+<img alt="Family at home" class="w-full h-full object-cover" data-alt="Minimalist living room with soft beige tones, a wooden table, and warm sunlight filtering through linen curtains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGTXgk9cs1pldfwqkHrYbDNQ1T1rx9fIbZIEWv2F0Dy254KLXq8Omn9jlsiKe6bOxJxtp2fBwdW5h0Pi6Yw7eAAtKtgbQIPgVZT-Dm0xRZo6h5lCENefkj8jotcr1ucd75S0lRUclKKAz7-oJNSrl2GK5AesaxIwFvkdexkLzfyA_aQuOpqrMNKcrln0kCgQ8Z9j0f4UgGfx-qrOoMHH6sa9WMUeiJS4YI9Mk0cLkUdiC7R1mgLozS0apoji5dxrZcggXQ8bhclcY"/>
+</div>
+<!-- Decorative blobs -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-tertiary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-8 left-1/4 w-32 h-32 bg-primary/10 rounded-full blur-2xl"></div>
+</div>
+</section>
+<!-- Main Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Account & Profile Section -->
+<div class="md:col-span-7 flex flex-col gap-8">
+<!-- Family Profile Card -->
+<div class="bg-surface-container-lowest rounded-lg p-8 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<h3 class="font-headline text-xl font-bold text-on-surface">Family Profile</h3>
+<button class="text-primary material-symbols-outlined" data-icon="edit_square">edit_square</button>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4 bg-surface-container-low p-4 rounded-lg">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="family_restroom">family_restroom</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-label">Account Name</p>
+<p class="font-semibold text-on-surface">The Henderson Family</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-4 rounded-lg">
+<div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant font-label">Shared Email</p>
+<p class="font-semibold text-on-surface">home@henderson.fam</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Linked Devices Bento Section -->
+<div class="bg-surface-container-low rounded-lg p-8">
+<h3 class="font-headline text-xl font-bold text-on-surface mb-6">Linked Devices</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-lg border-b-4 border-primary transition-transform hover:scale-[1.02]">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="tablet_mac">tablet_mac</span>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded-full">ACTIVE</span>
+</div>
+<p class="font-bold text-on-surface">Kitchen Kiosk</p>
+<p class="text-sm text-on-surface-variant">iPad Pro • V 4.2.1</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg border-b-4 border-outline-variant transition-transform hover:scale-[1.02]">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-outline text-3xl" data-icon="smartphone">smartphone</span>
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold px-2 py-1 rounded-full">OFFLINE</span>
+</div>
+<p class="font-bold text-on-surface">Parent Phone</p>
+<p class="text-sm text-on-surface-variant">iPhone 14 • V 4.1.9</p>
+</div>
+<div class="bg-surface-container-lowest/50 border-2 border-dashed border-outline-variant p-6 rounded-lg flex flex-col items-center justify-center text-center cursor-pointer hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined text-outline-variant text-4xl mb-2" data-icon="add_circle">add_circle</span>
+<p class="text-sm font-semibold text-on-surface-variant">Link New Device</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar Content -->
+<div class="md:col-span-5 flex flex-col gap-8">
+<!-- Subscription Management -->
+<div class="bg-secondary-container rounded-lg p-8 text-on-secondary-container">
+<h3 class="font-headline text-xl font-bold mb-4">Premium Membership</h3>
+<p class="text-sm mb-6 opacity-90">Your family is currently on the <span class="font-bold">Annual Calm Plus</span> plan.</p>
+<div class="bg-white/20 backdrop-blur-md rounded-lg p-5 mb-6">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-bold uppercase tracking-wider">Next Billing</span>
+<span class="text-xs">Oct 24, 2024</span>
+</div>
+<p class="text-2xl font-bold">$12.99<span class="text-sm font-normal opacity-70">/mo</span></p>
+</div>
+<button class="w-full bg-secondary text-on-secondary font-bold py-3 rounded-full hover:shadow-lg transition-all active:scale-95">
+                        Manage Subscription
+                    </button>
+</div>
+<!-- Support & FAQ -->
+<div class="bg-surface-container-lowest rounded-lg p-8">
+<h3 class="font-headline text-xl font-bold text-on-surface mb-6">Support &amp; Help</h3>
+<div class="space-y-4">
+<a class="flex items-center justify-between p-4 bg-surface rounded-lg hover:bg-surface-container-high transition-colors group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="help_center">help_center</span>
+<span class="font-medium">FAQ &amp; Tutorials</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-surface rounded-lg hover:bg-surface-container-high transition-colors group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-medium">Contact Support</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-surface rounded-lg hover:bg-surface-container-high transition-colors group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="privacy_tip">privacy_tip</span>
+<span class="font-medium">Safety Center</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Sign Out -->
+<button class="w-full flex items-center justify-center gap-3 text-error font-bold py-4 rounded-xl border-2 border-transparent hover:bg-error/5 transition-colors">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Sign Out
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-[#1a1c1e]/80 backdrop-blur-xl shadow-[0_-8px_24px_rgba(0,0,0,0.04)] rounded-t-[3rem] border-none">
+<a class="flex flex-col items-center justify-center text-[#3c656c] dark:text-[#8e9192] px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] rounded-full transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-['Lexend'] font-medium text-xs">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#3c656c] dark:text-[#8e9192] px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] rounded-full transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="insights">insights</span>
+<span class="font-['Lexend'] font-medium text-xs">Insights</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#3c656c] dark:text-[#8e9192] px-5 py-2 hover:bg-[#f1f4f5] dark:hover:bg-[#3c4143] rounded-full transition-all" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="category">category</span>
+<span class="font-['Lexend'] font-medium text-xs">Library</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#34685b]/10 dark:bg-[#A3D9C9]/10 text-[#34685b] dark:text-[#A3D9C9] rounded-full px-5 py-2 transition-all active:scale-90 spring-behavior" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Lexend'] font-medium text-xs">Account</span>
+</a>
+</nav>
+</body></html>

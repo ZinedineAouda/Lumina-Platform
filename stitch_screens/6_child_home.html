@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CalmConnect - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#735578",
+                        "on-surface-variant": "#5a6062",
+                        "primary-container": "#b7eedd",
+                        "surface-container-highest": "#dee3e6",
+                        "primary-fixed": "#b7eedd",
+                        "tertiary-dim": "#66496b",
+                        "on-primary": "#e3fff5",
+                        "secondary-dim": "#30595f",
+                        "secondary": "#3c656c",
+                        "surface-variant": "#dee3e6",
+                        "inverse-surface": "#0c0f10",
+                        "on-tertiary": "#fff7fb",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-container": "#265a4e",
+                        "error-dim": "#67040d",
+                        "tertiary-fixed": "#fad3fd",
+                        "on-background": "#2d3335",
+                        "on-secondary-container": "#2e585e",
+                        "on-tertiary-fixed": "#4f3455",
+                        "primary-fixed-dim": "#a9dfcf",
+                        "on-error-container": "#6e0a12",
+                        "secondary-fixed-dim": "#b1dce3",
+                        "surface-container-high": "#e5e9eb",
+                        "on-error": "#fff7f6",
+                        "on-secondary": "#ebfcff",
+                        "inverse-on-surface": "#9b9d9e",
+                        "primary-dim": "#275c50",
+                        "outline": "#767c7e",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#386268",
+                        "background": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#6d4f72",
+                        "error-container": "#fa746f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d5dbdd",
+                        "surface-container-low": "#f1f4f5",
+                        "secondary-container": "#bfeaf1",
+                        "on-surface": "#2d3335",
+                        "surface-container": "#ebeef0",
+                        "on-tertiary-container": "#634668",
+                        "on-primary-fixed": "#0f483c",
+                        "tertiary-fixed-dim": "#ebc5ef",
+                        "error": "#a83836",
+                        "on-primary-fixed-variant": "#316458",
+                        "secondary-fixed": "#bfeaf1",
+                        "tertiary-container": "#fad3fd",
+                        "on-secondary-fixed": "#1a454b",
+                        "outline-variant": "#adb3b5",
+                        "inverse-primary": "#baf1e0",
+                        "surface-tint": "#34685b",
+                        "primary": "#34685b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": [
+                            "Plus Jakarta Sans"
+                        ],
+                        "body": [
+                            "Lexend"
+                        ],
+                        "label": [
+                            "Lexend"
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    .active-scale:active {
+        transform: scale(0.95);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased h-screen w-screen overflow-hidden flex flex-col p-6 gap-6">
+<div class="flex justify-between items-center px-4 pt-2">
+<h1 class="font-headline font-extrabold text-2xl text-primary tracking-tight">CalmConnect</h1>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center hover:bg-secondary-container/80 transition-colors active:scale-90" onclick="window.location.href='{{DATA:SCREEN:SCREEN_9}}'" title="Go to Parent Settings">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">person</span>
+</button>
+</div>
+</div>
+<main class="flex-1 flex flex-col gap-6 w-full max-w-5xl mx-auto h-full pb-8">
+<button class="flex-1 w-full bg-[#E9F8F0] rounded-[3rem] flex flex-col items-center justify-center gap-6 hover:opacity-90 transition-all duration-300 group shadow-[0_8px_24px_rgba(45,51,53,0.05)] border-0 focus:outline-none focus:ring-4 focus:ring-[#6FCF97] focus:ring-offset-4 focus:ring-offset-surface active:scale-[0.98]" onclick="window.location.href='{{DATA:SCREEN:SCREEN_6}}'">
+<div class="w-32 h-32 md:w-48 md:h-48 rounded-full bg-[#6FCF97] flex items-center justify-center mb-4 group-hover:scale-105 transition-transform duration-500 ease-out">
+<span class="material-symbols-outlined text-[#FFFFFF] text-[5rem] md:text-[8rem]" style="font-variation-settings: 'FILL' 1;">front_hand</span>
+</div>
+<span class="font-headline font-bold text-4xl md:text-6xl text-[#6FCF97] tracking-tight">Basic Needs</span>
+</button>
+<button class="flex-1 w-full bg-[#EAF6FF] rounded-[3rem] flex flex-col items-center justify-center gap-6 hover:opacity-90 transition-all duration-300 group shadow-[0_8px_24px_rgba(45,51,53,0.05)] border-0 focus:outline-none focus:ring-4 focus:ring-[#56CCF2] focus:ring-offset-4 focus:ring-offset-surface active:scale-[0.98]" onclick="window.location.href='{{DATA:SCREEN:SCREEN_19}}'">
+<div class="w-32 h-32 md:w-48 md:h-48 rounded-full bg-[#56CCF2] flex items-center justify-center mb-4 group-hover:scale-105 transition-transform duration-500 ease-out">
+<span class="material-symbols-outlined text-[#FFFFFF] text-[5rem] md:text-[8rem]" style="font-variation-settings: 'FILL' 1;">mood</span>
+</div>
+<span class="font-headline font-bold text-4xl md:text-6xl text-[#56CCF2] tracking-tight">My Feelings Today</span>
+</button>
+</main>
+</body></html>

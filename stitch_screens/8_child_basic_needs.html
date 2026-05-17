@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Basic Needs - CalmConnect</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#735578",
+                        "on-surface-variant": "#5a6062",
+                        "primary-container": "#b7eedd",
+                        "surface-container-highest": "#dee3e6",
+                        "primary-fixed": "#b7eedd",
+                        "tertiary-dim": "#66496b",
+                        "on-primary": "#e3fff5",
+                        "secondary-dim": "#30595f",
+                        "secondary": "#3c656c",
+                        "surface-variant": "#dee3e6",
+                        "inverse-surface": "#0c0f10",
+                        "on-tertiary": "#fff7fb",
+                        "surface-bright": "#f8f9fa",
+                        "on-primary-container": "#265a4e",
+                        "error-dim": "#67040d",
+                        "tertiary-fixed": "#fad3fd",
+                        "on-background": "#2d3335",
+                        "on-secondary-container": "#2e585e",
+                        "on-tertiary-fixed": "#4f3455",
+                        "primary-fixed-dim": "#a9dfcf",
+                        "on-error-container": "#6e0a12",
+                        "secondary-fixed-dim": "#b1dce3",
+                        "surface-container-high": "#e5e9eb",
+                        "on-error": "#fff7f6",
+                        "on-secondary": "#ebfcff",
+                        "inverse-on-surface": "#9b9d9e",
+                        "primary-dim": "#275c50",
+                        "outline": "#767c7e",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#386268",
+                        "background": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#6d4f72",
+                        "error-container": "#fa746f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d5dbdd",
+                        "surface-container-low": "#f1f4f5",
+                        "secondary-container": "#bfeaf1",
+                        "on-surface": "#2d3335",
+                        "surface-container": "#ebeef0",
+                        "on-tertiary-container": "#634668",
+                        "on-primary-fixed": "#0f483c",
+                        "tertiary-fixed-dim": "#ebc5ef",
+                        "error": "#a83836",
+                        "on-primary-fixed-variant": "#316458",
+                        "secondary-fixed": "#bfeaf1",
+                        "tertiary-container": "#fad3fd",
+                        "on-secondary-fixed": "#1a454b",
+                        "outline-variant": "#adb3b5",
+                        "inverse-primary": "#baf1e0",
+                        "surface-tint": "#34685b",
+                        "primary": "#34685b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Lexend", "sans-serif"],
+                        "label": ["Lexend", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Smooth spring-like transitions for interactions */
+        .spring-transition {
+            transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        /* Custom ambient shadow to avoid pure black harshness */
+        .ambient-shadow {
+            box-shadow: 0 8px 24px rgba(45, 51, 53, 0.08);
+        }
+        /* Playful bubbly background pattern */
+        .bg-bubbly-pattern {
+            background-color: #f8f9fa;
+            background-image: radial-gradient(#b7eedd 3px, transparent 3px);
+            background-size: 40px 40px;
+        }
+
+        /* Full-screen expansion overlay */
+        #selection-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .expanding-icon {
+            animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.5); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-bubbly-pattern text-on-surface font-body min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container antialiased overflow-x-hidden">
+<!-- Selection Overlay (Simulated Audio/Expansion state) -->
+<div id="selection-overlay">
+<div class="flex flex-col items-center" id="overlay-content">
+<div class="w-64 h-64 rounded-[3rem] flex items-center justify-center mb-8 expanding-icon" id="overlay-icon-container">
+<span class="material-symbols-outlined text-[10rem]" id="overlay-icon"></span>
+</div>
+<h2 class="font-headline font-extrabold text-5xl tracking-tight text-on-surface" id="overlay-text"></h2>
+<div class="mt-8 flex items-center gap-2">
+<span class="material-symbols-outlined animate-pulse text-primary text-3xl">volume_up</span>
+<span class="text-on-surface-variant font-medium">Playing audio...</span>
+</div>
+</div>
+</div>
+<!-- Header / Top Bar -->
+<header class="w-full px-6 pt-12 pb-6 flex items-center z-10 sticky top-0 bg-surface/80 backdrop-blur-md border-b border-surface-container/50">
+<!-- Back Button -->
+<button aria-label="Go back home" class="w-14 h-14 flex items-center justify-center bg-white rounded-full text-secondary ambient-shadow hover:bg-surface-container-lowest active:scale-90 transition-all duration-300 spring-transition focus:outline-none focus:ring-4 focus:ring-secondary-container" onclick="window.location.href='{{DATA:SCREEN:SCREEN_16}}'">
+<span class="material-symbols-outlined" style="font-size: 28px; font-variation-settings: 'wght' 400;">arrow_back</span>
+</button>
+<!-- Page Title -->
+<h1 class="ml-6 font-headline font-extrabold text-3xl tracking-tight text-on-surface">I need...</h1>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-4 sm:px-6 pb-16 w-full max-w-3xl mx-auto">
+<!-- 8-Grid Layout (2 cols, 4 rows) -->
+<div class="grid grid-cols-2 gap-4 sm:gap-6 mt-4">
+<!-- Item 1: Food -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#F2C94C]/50" onclick="handleNeedSelect('restaurant', 'Food', '#FFF8E1', '#F2C94C')">
+<div class="w-full aspect-square bg-[#FFF8E1] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#FDEBB2] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#F2C94C] group-active:text-[#D9A92E] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">restaurant</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Food</span>
+</button>
+<!-- Item 2: Water -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#56CCF2]/50" onclick="handleNeedSelect('water_drop', 'Water', '#EAF6FF', '#56CCF2')">
+<div class="w-full aspect-square bg-[#EAF6FF] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#CDE8FF] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#56CCF2] group-active:text-[#3AA5D9] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">water_drop</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Water</span>
+</button>
+<!-- Item 3: Toilet -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#BB6BD9]/50" onclick="handleNeedSelect('wc', 'Toilet', '#F6ECFF', '#BB6BD9')">
+<div class="w-full aspect-square bg-[#F6ECFF] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#E8D1FF] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#BB6BD9] group-active:text-[#9B51BF] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">wc</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Toilet</span>
+</button>
+<!-- Item 4: Sleep -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#2F80ED]/50" onclick="handleNeedSelect('bedtime', 'Sleep', '#E6F0FF', '#2F80ED')">
+<div class="w-full aspect-square bg-[#E6F0FF] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#C8DDFF] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#2F80ED] group-active:text-[#1F65C7] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">bedtime</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Sleep</span>
+</button>
+<!-- Item 5: Play -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#6FCF97]/50" onclick="handleNeedSelect('toys', 'Play', '#E9F8F0', '#6FCF97')">
+<div class="w-full aspect-square bg-[#E9F8F0] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#CAF2DB] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#6FCF97] group-active:text-[#4FB77B] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">toys</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Play</span>
+</button>
+<!-- Item 6: Go Outside -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#27AE60]/50" onclick="handleNeedSelect('park', 'Go Outside', '#EAF7EE', '#27AE60')">
+<div class="w-full aspect-square bg-[#EAF7EE] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#C9F0D6] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#27AE60] group-active:text-[#1E8A4A] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">park</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide text-center leading-tight mb-1">Go Outside</span>
+</button>
+<!-- Item 7: Pain -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#EB5757]/50" onclick="handleNeedSelect('healing', 'Pain', '#FFEAEA', '#EB5757')">
+<div class="w-full aspect-square bg-[#FFEAEA] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#FFD1D1] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#EB5757] group-active:text-[#D13B3B] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">healing</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Pain</span>
+</button>
+<!-- Item 8: Hug -->
+<button class="flex flex-col items-center p-3 bg-white rounded-[2rem] ambient-shadow hover:shadow-[0_12px_32px_rgba(45,51,53,0.12)] active:scale-95 transition-all duration-300 spring-transition group focus:outline-none focus:ring-4 focus:ring-[#F2994A]/50" onclick="handleNeedSelect('volunteer_activism', 'Hug', '#FFF1E6', '#F2994A')">
+<div class="w-full aspect-square bg-[#FFF1E6] rounded-[1.5rem] flex items-center justify-center mb-2 group-active:bg-[#FFE0C7] transition-colors duration-300">
+<span class="material-symbols-outlined text-[4.5rem] text-[#F2994A] group-active:text-[#D47E2F] group-active:scale-110 transition-all duration-300 spring-transition" style="font-variation-settings: 'wght' 400;">volunteer_activism</span>
+</div>
+<span class="font-label font-medium text-sm text-on-surface-variant tracking-wide mb-1">Hug</span>
+</button>
+</div>
+</main>
+<script>
+    function handleNeedSelect(icon, label, bgColor, iconColor) {
+        const overlay = document.getElementById('selection-overlay');
+        const overlayIconContainer = document.getElementById('overlay-icon-container');
+        const overlayIcon = document.getElementById('overlay-icon');
+        const overlayText = document.getElementById('overlay-text');
+
+        // Set content
+        overlayIcon.innerText = icon;
+        overlayText.innerText = label;
+        overlayIconContainer.style.backgroundColor = bgColor;
+        overlayIcon.style.color = iconColor;
+
+        // Show overlay
+        overlay.style.display = 'flex';
+
+        // Auto-return after 3 seconds (simulated feedback loop)
+        setTimeout(() => {
+            window.location.href = '{{DATA:SCREEN:SCREEN_16}}';
+        }, 3000);
+    }
+</script>
+</body></html>
