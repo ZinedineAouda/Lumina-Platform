@@ -826,7 +826,7 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen>
                       );
                     },
                     child: Text(
-                      'NABRA',
+                      ParentStrings.appName(lang).toUpperCase(),
                       style: GoogleFonts.outfit(
                         fontWeight: FontWeight.w900,
                         fontSize: 20,

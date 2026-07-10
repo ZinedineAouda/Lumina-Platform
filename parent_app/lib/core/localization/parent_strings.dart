@@ -2,6 +2,17 @@ import '../providers/language_provider.dart';
 import 'package:shared_core/shared_core.dart';
 
 class ParentStrings {
+  static String appName(AppLanguage lang) {
+    switch (lang) {
+      case AppLanguage.arabic:
+        return 'نبرة';
+      case AppLanguage.algerian:
+        return 'نبرة';
+      default:
+        return 'Nabra';
+    }
+  }
+
   // ── Dashboard & Monitoring ──────────────────────────────────────────────
   static String add(AppLanguage lang) {
     switch (lang) {

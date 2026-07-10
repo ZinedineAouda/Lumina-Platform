@@ -7,6 +7,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'core/router/parent_router.dart';
 import 'core/providers/language_provider.dart';
+import 'core/localization/parent_strings.dart';
 import 'shared/widgets/realtime_action_observer.dart';
 
 final appInitializedProvider = StateProvider<bool>((ref) => false);
@@ -158,7 +159,7 @@ class _ParentAppState extends ConsumerState<ParentApp> {
     final currentLanguage = ref.watch(languageProvider);
 
     return MaterialApp.router(
-      title: 'Nabra',
+      onGenerateTitle: (context) => ParentStrings.appName(currentLanguage),
       debugShowCheckedModeBanner: false,
       locale: Locale(currentLanguage.languageCode),
       supportedLocales: const [Locale('en'), Locale('ar')],
